@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.app-container {
+  background-color: #cffcf1;
+  min-height: 100vh;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.heading {
+  font-family: Roboto;
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.digital-timer-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  padding: 35px;
+  border-radius: 12px;
+  width: 80%;
+  max-width: 700px;
+}
+
+.timer-display-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/digital-timer-elapsed-bg.png');
+  background-size: cover;
+  width: 50%;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.elapsed-time-container {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 15px 30px;
+  text-align: center;
+}
+
+.elapsed-time {
+  font-size: 40px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.timer-state {
+  font-size: 20px;
+  margin-top: 8px;
+}
+
+.controls-container {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timer-controller-container {
+  display: flex;
+  margin-bottom: 28px;
+}
+
+.timer-controller-btn {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.timer-controller-icon {
+  width: 25px;
+  margin-right: 8px;
+}
+
+.timer-limit-controller-container {
+  text-align: center;
+}
+
+.limit-label {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.timer-limit-controller {
+  display: flex;
+  align-items: center;
+}
+
+.limit-controller-button {
+  font-size: 24px;
+  width: 45px;
+  height: 45px;
+  background-color: transparent;
+  border: 2px solid #000;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.limit-label-and-value-container {
+  background-color: #00d9f5;
+  padding: 8px 25px;
+  margin: 0 15px;
+  border-radius: 6px;
+}
+
+.limit-value {
+  font-size: 20px;
+  margin: 0;
+}
+
